@@ -1,0 +1,13 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "lumache"
+version = "0.1.0"
+authors = [
+  { name = "Kim HyungJun", email = "brandon0812@hanyang.ac.kr" },
+]
+description = "Example library for Sphinx & Read the Docs tutorial."
+readme = "README.rst"
+requires-python = ">=3.10"
